@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coded Bar Service page</title>
+    <link rel="stylesheet" href="service.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="fontawesome--css/all.min.css" />
+    <link rel="stylesheet" href="fontawesome--css/fontawesome.min.css" />
+    <link rel="icon" type="image/jpg" href="/images/BFS-logo.jpg">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div class="menubtn" id="open" onclick="openNav()">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="menubtn-close" id="close" onclick="closeNav()">
+        <i class="fa-solid fa-times"></i>
+      </div>
+      <div class="logo">
+        <a href="index.html"><img src="/images/BFS-logo-edit.png" alt="BFS logo" /></a>
+      </div>
+    <header>
+        <div class="navigation">
+          <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li class="menu-dropdown">
+                <a href="menu.html">Menu</a>
+                <!-- <ul>
+                  <li class="drinks">
+                    <a href="menu.html#food">Food</a>
+                  </li>
+                  <li class="drinks">
+                    <a href="menu.html#drinks">Drinks</a
+                    >
+                  </li>
+                  <li class="drinks">
+                    <a href="menu.html#parfait">Parfait</a>
+                  </li>
+                  <li class="drinks">
+                    <a href="menu.html#smoothies">Smoothies</a>
+                  </li>
+                </ul> -->
+              </li>
+              <li><a href="service.html"class="active">Services</a></li>
+              <li><a href="https://wa.me/2347032269794" target="_blank">Bookings</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+              <!-- <li><a href="#register" onclick="toggle()">Register</a></li> -->
+            </ul>
+          </nav>
+          <button type="button">
+            <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+          </button>
+        </div>
+    </header>
+    <div class="service-container" id="blur">
+        <div class="service-container">
+            <div class="heading">
+                <h1>Our Services</h1>
+            </div>
+            <div class="service-box">
+                <h2>01</h2>
+                <h3>Event Coverage</h3>
+                <p>
+                    Call us for exclusive onsite coverage of your most anticipated events, thrilling moments, 
+                    and unforgettable experiences. We got you covered! 
+                    Click <a href="https://wa.me/2347032269794" target="_blank"><em style="color: dodgerblue;">here...</em></a>
+                </p>
+            </div>
+            <div class="service-box">
+                <h2>02</h2>
+                <h3>Home Service</h3>
+                <p>
+                    Discover our convenient, reliable, and professional home services tailored to your needs. 
+                    Experience exceptional expertise in the comfort of your own home.
+                    Click <a href="https://wa.me/2347032269794" target="_blank"><em style="color: dodgerblue;">here...</em></a>
+                </p>
+            </div>
+            <div class="service-box">
+                <h2>03</h2>
+                <h3>Delivery</h3>
+                <p>
+                    Enjoy seamless and punctual delivery services to offices and homes. 
+                    Experience swift and reliable delivery that guarantee your satisfaction.
+                    Click <a href="https://wa.me/2347032269794" target="_blank"><em style="color: dodgerblue;">here...</em></a>
+                </p>
+            </div>
+            <div class="service-box">
+                <h2>04</h2>
+                <h3>Training</h3>
+                <p>
+                    Learn the art of crafting delicious smoothies and parfait with expert-led training. 
+                    Discover tantalizing flavors and master the skills to create refreshing and nutritious treats.
+                    Click <em style="color: dodgerblue;" onclick="regbtn()" class="register-here">here...</em>
+                </p>
+            </div>  
+        </div>
+    </div>
+
+  <!-- ========================= Registration Form =========================== -->
+<div class="container" id="form">
+    <div class="title">
+        <h2>Registration Form</h2>
+    </div>
+
+    <form action="#" method="post" target="_self">
+
+        <!-- https://formsubmit.co/kalukaluokomba@gmail.com -->
+        
+        <div class="User-details">
+            <div class="input-box">
+                <span class="details">FULL NAME</span>
+                <input type="text" placeholder="Enter Your Name" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">ADDRESS </span>
+                <input type="text" placeholder="Address Line 1" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">PHONE NUMBER</span>
+                <input type="text" placeholder="Enter Your Number" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">EMAIL ADDRESS</span>
+                <input type="text" placeholder="Enter Your Email" required />
+            </div>
+            
+            <div class="input-box gender">
+                <label for="gender">GENDER:</label>
+                <input type="radio" name="gender" id="dot-1" /><span>Male</span> 
+                <input type="radio" name="gender" id="dot-2" /><span>Female</span>
+            </div>
+
+            <div class="input-box training">
+                <label for="training-choice">CHOICE:</label>
+                <select name="Training" id="training-choice">
+                <option id="deemed">select . . .</option>
+                <option value="Parfait">Perfait</option>
+                <option value="Parfait">Smoothies</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="information">
+            <label for="other-information">Other Information (optional...)</label>
+            <textarea name="other-information" id="information" cols="200" rows="5"></textarea>
+        </div>
+        <div class="button">
+            <button type="submit" onclick="regbtn()">Submit</button>
+        </div>
+    </form>
+</div>
+
+    <div id="navtabs">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="service.html">Services</a>
+            <a href="https://wa.me/2347032269794" target="_blank">Bookings</a>
+            <a href="index.html#contact">Contact</a>
+            <!-- <a href="#register" onclick="regbtn(); tab();">Register</a> -->
+            <a href="https://wa.me/2347032269794" target="_blank" onclick="navtabClose()">Order</a>
+        </nav>
+    </div>
+    <div class="service-copyright">
+      <p>All rights reserved &copy; 2024. <em>Powered by Beyond Fab</em></p>
+    </div>
+</body>
+</html>

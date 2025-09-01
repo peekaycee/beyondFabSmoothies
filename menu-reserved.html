@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coded Bar Menu</title>
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="media.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="fontawesome--css/all.min.css" />
+    <link rel="stylesheet" href="fontawesome--css/fontawesome.min.css" />
+    <link rel="icon" type="image/jpg" href="/images/coded_bar_logo.jpg">
+  </head>
+  <body>
+    <div class="mainBG" id="blur">
+      <div class="menuheader" id="arrow-top">
+        <div class="logoM">
+          <a href="index.html"><img src="/images/coded_bar_logo.jpg" alt="logo"/></a>
+        </div>
+
+        <div class="menubtn" id="open" onclick="openNav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="menubtn-close" id="close" onclick="closeNav()">
+            <i class="fa-solid fa-times"></i>
+        </div>
+        <div class="category">
+          <a href="#food">Food</a>
+          <a href="#drinks">Drinks</a>
+          <a href="#parfait">Parfait</a>
+          <a href="#smoothies">Smoothies</a>
+          <div id="category-dropdown">
+            <p>Category</p> 
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+        </div>
+      </div>
+      <div id="category-dropdown-list">
+        <ul>
+          <li><a href="#food">Food</a></li>
+          <li><a href="#drinks">Drinks</a></li>
+          <li><a href="#parfait">Parfait</a></li>
+          <li><a href="#smoothies">Smoothies</a></li>
+        </ul>
+      </div>
+        
+        <div class="headline" id="food"></div>
+        <div class="headline box left raise">Food</div>
+
+        <div class="menu">
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 1</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 2</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 3</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 4</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 5</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Recipe 6</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+            <div class="menu">
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Recipe 7</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Recipe 8</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Recipe 9</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="headline" id="drinks"></div>
+        <div class="headline box left">Drinks</div>
+
+        <div class="menu">
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Drink 1</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Drink 2</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Drink 3</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Drink 4</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image" />
+            </div> 
+            <div class="tags">
+              <p>Drink 5</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Drink 6</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+            <div class="menu">
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Drink 7</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Drink 8</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Drink 9</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="headline" id="parfait"></div>
+        <div class="headline box left">Parfait</div>
+
+        <div class="menu">
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 1</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 2</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 3</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 4</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 5</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 6</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+            <div class="menu">
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 7</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 8</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 9</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="headline" id="smoothies"></div>
+        <div class="headline box left">Smoothies</div>
+
+        <div class="menu">
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 1</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 2</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box right">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 3</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 4</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 5</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+
+          <div class="menulist box left">
+            <div class="menupics">
+              <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+            </div>
+            <div class="tags">
+              <p>Menu 6</p>
+              <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+            <div class="menu">
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 7</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 8</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+    
+              <div class="menulist box right">
+                <div class="menupics">
+                  <img src="/images/istockphoto-1081369140-612x612.jpg" alt="menu-image"/>
+                </div>
+                <div class="tags">
+                  <p>Menu 9</p>
+                  <a href="https://wa.me/2347032269794" target="_blank">Order</a>
+                </div>
+              </div>
+            </div>
+        
+      </div>
+    </div>
+    
+<!-- ========================= Registration Form =========================== -->
+<div class="container" id="form">
+    <div class="title">
+        <h2>Registration Form</h2>
+    </div>
+
+    <form action="#" method="post" target="_self">
+
+        <!-- https://formsubmit.co/kalukaluokomba@gmail.com -->
+        
+        <div class="User-details">
+            <div class="input-box">
+                <span class="details">FULL NAME</span>
+                <input type="text" placeholder="Enter Your Name" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">ADDRESS </span>
+                <input type="text" placeholder="Address Line 1" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">PHONE NUMBER</span>
+                <input type="text" placeholder="Enter Your Number" required />
+            </div>
+        
+            <div class="input-box">
+                <span class="details">EMAIL ADDRESS</span>
+                <input type="text" placeholder="Enter Your Email" required />
+            </div>
+            
+            <div class="input-box gender">
+                <label for="gender">GENDER:</label>
+                <input type="radio" name="gender" id="dot-1" /><span>Male</span> 
+                <input type="radio" name="gender" id="dot-2" /><span>Female</span>
+            </div>
+
+            <div class="input-box training">
+                <label for="training-choice">CHOICE:</label>
+                <select name="Training" id="training-choice">
+                <option id="deemed">select . . .</option>
+                <option value="Parfait">Perfait</option>
+                <option value="Parfait">Smoothies</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="information">
+            <label for="other-information">Other Information (optional...)</label>
+            <textarea name="other-information" id="information" cols="200" rows="5"></textarea>
+        </div>
+        <div class="button">
+            <button type="submit" onclick="regbtn()">Submit</button>
+        </div>
+    </form>
+    
+</div>
+
+<div id="navtabs">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="service.html">Services</a>
+    <a href="https://wa.me/2347032269794" target="_blank">Bookings</a>
+    <a href="#contact" onclick='navtabClose()'>Contact</a>
+    <!-- <a href="#register" onclick="regbtn(); tab();">Register</a> -->
+    <a href="https://wa.me/2347032269794" target="_blank" onclick='navtabClose()'>Order</a>
+  </nav>
+</div>
+<hr>
+<!----------------- footer -------------------->
+ <footer class="footer">
+  <div>
+    <h3><span>Quick L</span>inks</h3>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="service.html">Services</a>
+      <a href="#">Bookings</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div>
+    <h3><span>Order N</span>ow!</h3>
+    <nav>
+      <a href="menu.html#parfait">Parfait</a>
+      <a href="menu.html#smoothies">Smoothies</a>
+      <a href="menu.html#food">Food</a>
+      <a href="menu.html#drinks">Drinks</a>
+    </nav>
+  </div>
+
+  <div class="contact" id="contact">
+    <h3><span>Contact U</span>s</h3>
+    <nav>
+      <p class="contactlink">
+        <a
+          href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31717.267140059317!2d3.4075788690699333!3d6.437900392584933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf51fa7abc425%3A0x59bff6aa2aef1328!2sBEYOND%20FAB%20SMOOTHIES!5e0!3m2!1sen!2sng!4v1665648752685!5m2!1sen!2sng"
+        >
+          <span><i class="fa-solid fa-address-book"></i></span>
+            Law School Bus/stop, Muri Okunola Park,<br> 
+            Adeyemo Alakija St, Victoria Island 101241,<br>  
+            Lagos.
+        </a>
+      </p>
+
+      <p class="phoneNumber">
+        <span><i class="fa-solid fa-phone"></i></span> 07032269794
+      </p>
+
+      <p class="email">
+       <span><i class="fa-solid fa-mail-bulk"></i></span>Beyondfab774@gmail.com
+      </p>
+    </nav>
+
+    <div class="media">
+      <!-- <a href="#"><i class="fa-brands fa-facebook"></i></a> -->
+      <a href="https://instagram.com/beyondfabsmoothies__ng?igshid=NTc4MTIwNjQ2YQ==
+      "><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/2347032269794"><i class="fa-brands fa-whatsapp"></i></a>
+      <!-- <a href="#"><i class="fa-brands fa-twitter"></i></a> -->
+      <a href="https://www.youtube.com/@beyondfabsmoothies5294"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+  </div>
+  <div>
+    <h3 class="location"><span>Locat</span>ion</h3>
+    <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31717.267140059317!2d3.4075788690699333!3d6.437900392584933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf51fa7abc425%3A0x59bff6aa2aef1328!2sBEYOND%20FAB%20SMOOTHIES!5e0!3m2!1sen!2sng!4v1665648752685!5m2!1sen!2sng"
+    width="450"
+      height="350"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+</footer>
+<div id="arrow-up">
+  <a href="#">&UpArrow;</a>
+</div>    
+<div class="copyright">
+        <p>2022, production: created by <em>Kalu</em></p>
+    </div>
+    
+    <!-- scriptings -->
+    <script>
+
+const boxes = document.querySelectorAll('.box');
+const trigger = window.innerHeight;
+function menuboxes() {
+    window.addEventListener('scroll', menuboxes => {
+            
+            boxes.forEach( box => {     
+                const boxTop = box.getBoundingClientRect().top;
+                if (boxTop < trigger) {
+                    box.classList.add('roll-in');
+                } else {
+                    box.classList.remove('roll-in');
+                }
+            })
+        } 
+        
+        );
+}
+menuboxes();
+    </script>
+<script src="index.js"></script>
+
+  </body>
+</html>
